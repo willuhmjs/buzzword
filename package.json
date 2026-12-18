@@ -14,7 +14,7 @@
 	"devDependencies": {
 		"@faker-js/faker": "^8.4.1",
 		"@sveltejs/adapter-static": "latest",
-		"@sveltejs/kit": "^2.0.0",
+		"@sveltejs/kit": "^3.1.1",
 		"@sveltejs/vite-plugin-svelte": "^3.0.0",
 		"@types/eslint": "^8.56.7",
 		"eslint": "^9.0.0",
